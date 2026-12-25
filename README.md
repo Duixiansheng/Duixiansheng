@@ -1,5 +1,7 @@
 ![Duixiansheng · Geospatial Software](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@35721b1db39924dce33a0fb6e3a9189861a5085d/assets/dusk.svg)
 
+<h1 align="center">👨‍🎓 <img width="70%" style="max-width:340px" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=26&amp;duration=2600&amp;pause=3000&amp;color=50998F&amp;center=true&amp;vCenter=true&amp;width=340&amp;height=38&amp;lines=Hi%21+I%27m+Duixiansheng" alt="Hi! I'm Duixiansheng"> 👋</h1>
+
 <p align="center"><strong>Remote Sensing　·　Spatial Machine Learning　·　Local AI</strong><br>Geospatial Software Developer</p>
 
 <p align="center">
