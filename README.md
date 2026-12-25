@@ -28,16 +28,19 @@
 ## Selected Projects
 
 **[TerraFrames](https://github.com/Duixiansheng/terraframes)**　·　Satellite imagery　[Windows release](https://github.com/Duixiansheng/terraframes/releases/latest)  
-Contact sheets, grid alignment and monthly composites for GeoTIFF time series.
+Contact sheets, grid alignment and monthly composites for GeoTIFF time series.  
+[Alignment benchmark](https://github.com/Duixiansheng/terraframes#性能实测) · 12 synthetic GeoTIFFs, pixel-identical output. Median runtime fell from 9.89 s with one worker to 2.80 s with four.
 
 **[TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit)**　·　Feature selection　[Windows release](https://github.com/Duixiansheng/feature-screening-toolkit/releases/latest)  
-Comparison of seven feature selection methods for binary classification, with evaluation on held-out data.
+Seven feature selection methods for binary classification. Grouped validation keeps samples from the same watershed in a single fold.
 
 **[QiYu](https://github.com/Duixiansheng/qiyu)**　·　Local AI  
 Encrypted pairing over a local network, shared memory and independent Ollama models on Windows and Android.
 
 **[HeadphoneEQ](https://github.com/Duixiansheng/HeadphoneEQ)**　·　Windows audio  
 Volume, channel balance and a ten-band equalizer in a single panel.
+
+**[Ningxia Silk Road Heritage Atlas](https://github.com/Duixiansheng/ningxia-silk-heritage-gis)**　·　WebGIS for exploring intangible cultural heritage across space and time.
 
 ## QGIS Plugins
 
