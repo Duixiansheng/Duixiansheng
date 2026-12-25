@@ -20,6 +20,14 @@
 <a href="https://github.com/Duixiansheng/ml-lazy-playground"><img height="23" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-86632F?style=flat-square&amp;logo=javascript&amp;logoColor=white"></a>
 <a href="https://github.com/Duixiansheng/qiyu"><img height="23" alt="Android" src="https://img.shields.io/badge/Android-33745F?style=flat-square&amp;logo=android&amp;logoColor=white"></a>
 <a href="https://github.com/Duixiansheng/qiyu"><img height="23" alt="Ollama" src="https://img.shields.io/badge/Ollama-424651?style=flat-square&amp;logo=ollama&amp;logoColor=white"></a>
+<br>
+<img height="23" alt="GDAL" src="https://img.shields.io/badge/GDAL-366B5B?style=flat-square&amp;logo=gdal&amp;logoColor=white">
+<img height="23" alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-965323?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
+<img height="23" alt="SQLite" src="https://img.shields.io/badge/SQLite-365F80?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
+<img height="23" alt=".NET" src="https://img.shields.io/badge/.NET-655283?style=flat-square&amp;logo=dotnet&amp;logoColor=white">
+<img height="23" alt="Vite" src="https://img.shields.io/badge/Vite-645997?style=flat-square&amp;logo=vite&amp;logoColor=white">
+<img height="23" alt="HTML5" src="https://img.shields.io/badge/HTML5-9B4D37?style=flat-square&amp;logo=html5&amp;logoColor=white">
+<img height="23" alt="CSS" src="https://img.shields.io/badge/CSS-405682?style=flat-square&amp;logo=css&amp;logoColor=white">
 </p>
 
 ## 代表作品　<sub>Selected work</sub>
