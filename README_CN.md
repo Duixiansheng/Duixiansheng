@@ -1,4 +1,4 @@
-![Duixiansheng · 遥感、空间分析与桌面工具](https://raw.githubusercontent.com/Duixiansheng/Duixiansheng/main/assets/dusk.svg)
+![Duixiansheng · 遥感、空间分析与桌面工具](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@35721b1db39924dce33a0fb6e3a9189861a5085d/assets/dusk.svg)
 
 <p align="center"><strong>遥感影像处理　·　空间机器学习　·　本地 AI</strong></p>
 
