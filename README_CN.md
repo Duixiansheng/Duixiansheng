@@ -28,16 +28,19 @@
 ## 代表作品　<sub>Selected work</sub>
 
 **[TerraFrames](https://github.com/Duixiansheng/terraframes)**　·　多时相遥感影像　[下载 Windows 版](https://github.com/Duixiansheng/terraframes/releases/latest)  
-多时相 GeoTIFF 影像预览、参考格网对齐与月度合成。
+多时相 GeoTIFF 影像预览、参考格网对齐与月度合成。  
+[对齐基准测试](https://github.com/Duixiansheng/terraframes#性能实测) · 12 张合成影像，单个工作进程与四路并行的中位耗时分别为 9.89 秒与 2.80 秒，输出逐像元一致。
 
 **[TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit)**　·　因子筛选　[下载 Windows 版](https://github.com/Duixiansheng/feature-screening-toolkit/releases/latest)  
-面向二分类任务的七种特征筛选方法对比与留出验证。
+对比七种二分类特征筛选方法。按流域分组验证时，同一流域的样本始终位于同一折。
 
 **[栖语 QiYu](https://github.com/Duixiansheng/qiyu)**　·　本地 AI  
 Windows 与 Android 局域网加密配对、跨端记忆共享与独立 Ollama 模型配置。
 
 **[HeadphoneEQ](https://github.com/Duixiansheng/HeadphoneEQ)**　·　Windows 音频控制  
 音量、声道平衡与十段均衡。
+
+**[宁夏丝路非遗地理志](https://github.com/Duixiansheng/ningxia-silk-heritage-gis)**　·　非物质文化遗产时空可视化与 WebGIS 地图展示。
 
 ## 地理分析　<sub>QGIS plugins</sub>
 
