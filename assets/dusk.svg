@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330">
-<title>Duixiansheng — Geospatial tools and software</title>
+<title>Duixiansheng — AI Applications, Machine Learning and Data Tools</title>
 <style>
 @keyframes rise{50%{transform:translateY(-21px)}}
 @keyframes flight{0%{transform:translate(570px,118px);opacity:0}16%,94%{opacity:1}to{transform:translate(1280px,12px)}}
@@ -34,7 +34,7 @@
 <path d="M0 272 Q157 247 324 290 T680 314 Q838 287 986 333" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 278 Q157 253 324 296 T680 319 Q838 291 986 339" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 284 Q157 259 324 302 T680 324 Q838 295 986 345" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 290 Q157 265 324 308 T680 329 Q838 299 986 351" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 296 Q157 271 324 314 T680 334 Q838 303 986 357" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 302 Q157 277 324 320 T680 339 Q838 307 986 363" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 308 Q157 283 324 326 T680 344 Q838 311 986 369" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 314 Q157 289 324 332 T680 349 Q838 315 986 375" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 320 Q157 295 324 338 T680 354 Q838 319 986 381" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 326 Q157 301 324 344 T680 359 Q838 323 986 387" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 332 Q157 307 324 350 T680 364 Q838 327 986 393" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/><path d="M0 338 Q157 313 324 356 T680 369 Q838 331 986 399" stroke="#b8cfaf" stroke-opacity=".45" fill="none"/>
 <g fill="#143e3e" font-family="DejaVu Sans, Arial, sans-serif">
 <path d="M66 79h46" stroke="#d46543" stroke-width="4"/>
-<text x="128" y="85" font-size="17" letter-spacing="4" font-weight="bold">GEOSPATIAL SOFTWARE</text>
+<text x="128" y="85" font-size="17" letter-spacing="4" font-weight="bold">SOFTWARE DEVELOPER</text>
 <text x="60" y="177" font-family="Georgia, DejaVu Serif, serif" font-size="84" letter-spacing="-4">Duixiansheng</text>
-<text clip-path="url(#reveal)" x="67" y="224" font-size="19" letter-spacing="1">Remote sensing　 /　 Spatial analysis　 /　 Desktop tools</text>
+<text clip-path="url(#reveal)" x="67" y="224" font-size="19" letter-spacing="1">AI applications　 /　 Machine learning　 /　 Data tools</text>
 </g></g></svg>
