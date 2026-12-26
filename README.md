@@ -23,6 +23,51 @@ Developer of **TerraFrames** and **TerraFactor**, desktop tools for satellite im
 
 ---
 
+## 🎬 Project Demos
+
+<sub>Recorded on Windows with sample data. Playback is condensed.</sub>
+
+### [TerraFrames](https://github.com/Duixiansheng/terraframes) · Batch raster alignment
+
+Four of seven synthetic GeoTIFFs share the reference grid. After alignment, all seven match its grid and extent.
+
+![TerraFrames · Batch raster alignment](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terraframes.gif)
+
+<details>
+<summary>View full-resolution screenshot</summary>
+
+![TerraFrames · Raster gallery highlighting a half-pixel offset](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terraframes.png)
+
+</details>
+
+### [TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit) · Feature selection
+
+Compare rankings from three methods, then test the selected features against the full set on held-out watersheds across four folds.
+
+![TerraFactor · Feature selection](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terrafactor.gif)
+
+<details>
+<summary>View full-resolution screenshot</summary>
+
+![TerraFactor · Feature rankings for the landslide sample dataset](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terrafactor.png)
+
+</details>
+
+### [QiYu](https://github.com/Duixiansheng/qiyu) · Local AI and chat history
+
+Translate a remote sensing note into English with a local model, then retrieve the original message by keyword.
+
+![QiYu · Local AI and chat history](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/qiyu.gif)
+
+<details>
+<summary>View full-resolution screenshot</summary>
+
+![QiYu · Local translation and the message retrieved by keyword](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/qiyu.png)
+
+</details>
+
+---
+
 ## 🧰 Languages, Frameworks & Tools
 
 <p>

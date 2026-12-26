@@ -23,6 +23,51 @@
 
 ---
 
+## 🎬 项目演示
+
+<sub>Windows 实机录制，使用示例数据。演示已压缩等待时间。</sub>
+
+### [TerraFrames](https://github.com/Duixiansheng/terraframes) · 批量栅格对齐
+
+7 张模拟 GeoTIFF 中，最初有 4 张与参考影像的格网对齐。批量处理后，7 张影像的格网与范围均一致。
+
+![TerraFrames · 批量栅格对齐](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terraframes.gif)
+
+<details>
+<summary>展开原始截图</summary>
+
+![TerraFrames · 影像浏览器中的半像元偏移](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terraframes.png)
+
+</details>
+
+### [TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit) · 因子筛选
+
+对照三种方法的因子排名，再按流域分组做四折验证，比较筛选前后模型在留出流域上的表现。
+
+![TerraFactor · 因子筛选](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terrafactor.gif)
+
+<details>
+<summary>展开原始截图</summary>
+
+![TerraFactor · 滑坡示例数据的因子排名](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/terrafactor.png)
+
+</details>
+
+### [QiYu](https://github.com/Duixiansheng/qiyu) · 栖语 · 本地推理与对话检索
+
+用本地模型将一条遥感处理笔记译为英文，再用关键词“卫星影像”找回原文。
+
+![QiYu · 栖语 · 本地推理与对话检索](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/qiyu.gif)
+
+<details>
+<summary>展开原始截图</summary>
+
+![QiYu · 本地翻译和按关键词找回的原消息](https://cdn.jsdelivr.net/gh/Duixiansheng/Duixiansheng@1fd17298c376db935c0436d432a93a809fe70444/assets/demos/qiyu.png)
+
+</details>
+
+---
+
 ## 🧰 编程语言、框架与工具
 
 <p>
