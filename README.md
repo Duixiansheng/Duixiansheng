@@ -105,11 +105,17 @@ Developer of **TerraFrames** and **TerraFactor**, desktop tools for satellite im
 
 ---
 
-## 📚 Releases & Documentation
+## 📚 Releases, Tests & Licenses
 
-- **TerraFrames** · [Windows](https://github.com/Duixiansheng/terraframes/releases/latest) · [Alignment benchmark](https://github.com/Duixiansheng/terraframes#性能实测)  
-  12 synthetic GeoTIFFs, pixel-identical results. Median runtime dropped from 9.89 s to 2.80 s with four workers instead of one.
-- **TerraFactor** · [Windows](https://github.com/Duixiansheng/feature-screening-toolkit/releases/latest) · [Grouped validation](https://github.com/Duixiansheng/feature-screening-toolkit#在留出样本上比较表现)
+| Project | Release | Tests on main | License |
+| :--- | :--- | :--- | :--- |
+| **[TerraFrames](https://github.com/Duixiansheng/terraframes)** | [Windows v5.0.0](https://github.com/Duixiansheng/terraframes/releases/tag/v5.0.0) | [![TerraFrames tests](https://github.com/Duixiansheng/terraframes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/terraframes/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/terraframes/blob/main/LICENSE) |
+| **[TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit)** | [Windows v5.0.1](https://github.com/Duixiansheng/feature-screening-toolkit/releases/tag/v5.0.1) | [![TerraFactor tests](https://github.com/Duixiansheng/feature-screening-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/feature-screening-toolkit/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/feature-screening-toolkit/blob/main/LICENSE) |
+| **[QiYu](https://github.com/Duixiansheng/qiyu)** | [Source preview v9.0.0-rc.1](https://github.com/Duixiansheng/qiyu/releases/tag/v9.0.0-rc.1) | [![QiYu tests](https://github.com/Duixiansheng/qiyu/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/qiyu/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/qiyu/blob/main/LICENSE) |
+
+- **TerraFrames** · [Alignment benchmark](https://github.com/Duixiansheng/terraframes/blob/main/benchmark-reference.json) on 12 synthetic GeoTIFFs. Median time fell from 9.89 s to 2.80 s with four workers. Pixel values matched.
+- **TerraFactor** · [Grouped validation](https://github.com/Duixiansheng/feature-screening-toolkit#在留出样本上比较表现) checks feature selection on held-out watersheds.
+- **QiYu** · [Simulated client tests](https://github.com/Duixiansheng/qiyu/tree/main/tests) cover shared chats and recall. The preview contains source only. Android device testing is pending.
 - **GeoCV** · [QGIS plugin](https://github.com/Duixiansheng/geocv-knndm-qgis-release/releases) · [User guide](https://github.com/Duixiansheng/geocv-knndm-qgis-release/blob/HEAD/geocv_workbench/README.md)
 
 ## 📬 Contact
