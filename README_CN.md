@@ -105,11 +105,17 @@
 
 ---
 
-## 📚 版本与文档
+## 📚 版本、测试与许可证
 
-- **TerraFrames** · [Windows](https://github.com/Duixiansheng/terraframes/releases/latest) · [对齐基准测试](https://github.com/Duixiansheng/terraframes#性能实测)  
-  12 张合成 GeoTIFF 影像，单路与四路并行中位耗时分别为 9.89 秒和 2.80 秒，输出逐像元一致。
-- **TerraFactor** · [Windows](https://github.com/Duixiansheng/feature-screening-toolkit/releases/latest) · [分组验证](https://github.com/Duixiansheng/feature-screening-toolkit#在留出样本上比较表现)
+| 项目 | 发布版本 | 主分支测试 | 许可 |
+| :--- | :--- | :--- | :--- |
+| **[TerraFrames](https://github.com/Duixiansheng/terraframes)** | [Windows v5.0.0](https://github.com/Duixiansheng/terraframes/releases/tag/v5.0.0) | [![TerraFrames tests](https://github.com/Duixiansheng/terraframes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/terraframes/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/terraframes/blob/main/LICENSE) |
+| **[TerraFactor](https://github.com/Duixiansheng/feature-screening-toolkit)** | [Windows v5.0.1](https://github.com/Duixiansheng/feature-screening-toolkit/releases/tag/v5.0.1) | [![TerraFactor tests](https://github.com/Duixiansheng/feature-screening-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/feature-screening-toolkit/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/feature-screening-toolkit/blob/main/LICENSE) |
+| **[QiYu](https://github.com/Duixiansheng/qiyu)** | [源码预览 v9.0.0-rc.1](https://github.com/Duixiansheng/qiyu/releases/tag/v9.0.0-rc.1) | [![QiYu tests](https://github.com/Duixiansheng/qiyu/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Duixiansheng/qiyu/actions/workflows/ci.yml?query=branch%3Amain) | [MIT](https://github.com/Duixiansheng/qiyu/blob/main/LICENSE) |
+
+- **TerraFrames** · 12 张合成影像的[对齐测试](https://github.com/Duixiansheng/terraframes/blob/main/benchmark-reference.json)中，单路与四路并行中位耗时为 9.89 秒和 2.80 秒，结果逐像元一致。
+- **TerraFactor** · [分组验证](https://github.com/Duixiansheng/feature-screening-toolkit#在留出样本上比较表现)在留出流域上检验因子筛选效果。
+- **栖语** · [模拟客户端测试](https://github.com/Duixiansheng/qiyu/tree/main/tests)覆盖共享对话与记忆检索。预览版仅含源码，Android 真机端到端验证待完成。
 - **GeoCV** · [QGIS 插件](https://github.com/Duixiansheng/geocv-knndm-qgis-release/releases) · [使用说明](https://github.com/Duixiansheng/geocv-knndm-qgis-release/blob/HEAD/geocv_workbench/README.md)
 
 ## 📬 联系
